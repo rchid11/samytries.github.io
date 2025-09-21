@@ -1,0 +1,147 @@
+ .hero {
+  height: 60vh; 
+  background: url("citycar.jpg") no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  border-radius: 30px;
+  box-shadow: 3px 3px 10px #636262 ;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); 
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1; 
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px; 
+
+ }
+
+
+
+
+
+ .from{
+   font-family: Arial, sans-serif;
+   background-color: #333;
+      color: #ccc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+    .form-container {
+      width: 350px;
+      background: #000;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #ccc;
+      margin-bottom: 20px;
+      font-size: 26px;
+      font-weight: bold;
+      line-height: 1.4em;
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #ddd;
+       display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    label span {
+      color: #3b3a3a; 
+      font-weight: normal;
+    }
+
+    select {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 10px;
+      background: #666;
+      color: #fff;
+      font-size : 14px;
+      appearance: none; 
+      display: center;
+      align-items: center;
+      align-self: center;
+    }
+
+    select option {
+      background: #333;
+      color: #fff;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+    .note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    .note span {
+      color: #ffffff;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background-color: #141414;
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+      letter-spacing: 1px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+    }
+
+    button:hover {
+      background-color: #111111;
+   }
+   .primary-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #e0dbdb;
+   }
+   h1{
+    color: rgb(105, 104, 104);
+    text-align: center;
+   }

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sami tries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="site-header">
+<ul class="car-types">
+  <li><a href="#1">City Car</a></li>
+  <li><a href="#2">Executive Car</a></li>
+  <li><a href="#3">Van</a></li>
+  <li><a href="#4">SUV</a></li>
+</ul>
+   </div>
+
+   <div class="container">
+    <!-- wheel-->
+    <div class="wheel">
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+      <div class="spoke"></div>
+    </div>
+
+    
+    <div class="content">
+      <h1>Take Your Car Wheels</h1>
+      <p>
+        We give you choice and quality. Safety and comfort are our priorities.
+      </p>
+     <button><a href="#features" class="btn-primary">CHOOSE YOUR CAR</a></button> 
+    </div>
+  </div>
+
+
+
+
+
+<section class="features" id="features">
+  <h2>choose your car type</h2>
+  <div class="feature-list">
+    <div class="feature-card">
+      <i class="fas fa-car" id="1"></i>
+
+
+      <h3>City Car</h3>
+      <p>Affordable and compact tires designed for everyday driving.</p>
+      <img src="download1.jpg" alt="final project">
+        <a href="citycar.html"class="btn-feature">City Car</a>
+    </div>
+
+    <div class="feature-card" id="2">
+      <i class="fas fa-briefcase"></i>
+
+      <h3>Executive Car</h3>
+      <p>Premium comfort and high-quality performance for luxury vehicles.</p>
+      <img src="s1s.jpg" alt="final project">
+        <a href="ExecutiveCar.html" class="btn-feature">Executive Car</a>
+    </div>
+    
+
+    <div class="feature-card" id="3">
+      <i class="fas fa-shuttle-van"></i>
+
+      <h3>Van</h3>
+      <p>Reliable and durable tires built for heavy-duty usage.</p>
+      <img src="van11.jpg" alt="final project">
+      <a href="van.html"class="btn-feature">van</a>
+    </div>
+
+    <div class="feature-card">
+      <i class="fas fa-truck-monster" id="4"></i>
+
+      <h3>SUV</h3>
+      <p>Strong grip and durability for all terrains and conditions.</p>
+      <img src="suv5.jpg" alt="final project">
+      <a href="suv.html" class="btn-feature">SUV</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<h2>TIRE SEARCH BY SIZE</h2>
+
+  <form>
+    <label for="section">SECTION WIDTH *</label><br>
+    <select id="section" name="section" required>
+      <option value="">ex: 205</option>
+      <option value="195">195</option>
+      <option value="205">205</option>
+      <option value="215">215</option>
+    </select>
+    <br><br>
+
+    <label for="aspect">ASPECT REPORT * (Height)</label><br>
+    <select id="aspect" name="aspect" required>
+      <option value="">ex: 55</option>
+      <option value="45">45</option>
+      <option value="50">50</option>
+      <option value="55">55</option>
+    </select>
+    <br><br>
+
+    <label for="rim">RIM SIZE *</label><br>
+    <select id="rim" name="rim" required>
+      <option value="">ex: 16</option>
+      <option value="15">15</option>
+      <option value="16">16</option>
+      <option value="17">17</option>
+    </select>
+    <br><br>
+
+    <p>* Required fields</p>
+   
+    <button id="searchBtn" class="btn-primary">Search wheel</button>
+  </form>
+
+
+
+
+
+
+
+<div id="buyForm" class="modal">
+  <div class="modal-content">
+    <span id="closeForm" class="close">&times;</span>
+    <h2>Buy Your wheel</h2>
+    <form>
+      
+      <label for="car">Choose wheel:</label>
+      <select id="car">
+        <option>City Car</option>
+        <option>Executive Car</option>
+        <option>Van</option>
+        <option>SUV</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" min="1" value="1">
+
+      <button type="submit" class="btn-primary">Confirm Purchase</button>
+    </form>
+  </div>
+</div>
+    
+
+
+
+
+
+
+
+
+  
+  <section class="about" id="about">
+    <h2>sami tyres</h2>
+    <p>
+      We provide a wide range of tires and services to ensure your safety and comfort on the road. 
+      From city cars to SUVs, we give you choice and quality.
+    </p>
+  </section>
+
+  
+
+
+  
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: samy@tyres.com</p>
+    <p>Phone: 0558173468</p>
+  </section>
+</main>
+
+
+
+
+
+
+<footer>
+  <p>© 2025 Sami Tyres. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
